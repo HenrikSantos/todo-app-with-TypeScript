@@ -1,28 +1,15 @@
-# PROJETO TodoApp With TypeScript!
-Projeto pessoal para aprender a usar React com TypeScript através do VITE, é o simples e famoso todo app, (lista de tarefas).
+# Daymark · Todo App with TypeScript
 
-Link: https://todo-app-with-typescript-one.vercel.app/
+A calm, responsive personal task workspace built with React, TypeScript and Vite. The app keeps tasks on the current device, supports editing, completion, deletion with undo, search, status filters, local light/dark preferences and optional example tasks. No sign-in or backend is required.
 
-## Habilidades desevolvidas:
+Existing data in the original browser localStorage keys (`todoArr`, `completedTodos`) remains compatible. Use the example tasks button on an empty list to try the workspace.
 
-- Configurar e usar TypeScript;
+## Development
+- `npm ci`
+- `npm run dev`
+- `npm test -- --runInBand`
+- `npm run build`
 
-- Criar um projeto React TypeScript com VITE;
+Live project: https://todo-app-with-typescript-one.vercel.app/
 
-- Configurar ESLint;
-
-## Técnologias usadas:
-
-Front-end:
-> Desenvolvido usando: HTML, CSS, TypeScript, React e ESLint.
-
-Back-end:
-> Desenvolvido usando: -------------
-
-## Executando aplicação
-- Clone utilizando: "git clone (chave ssh do projeto)";
-- No terminal use o comando npm install;
-- No terminal use o npm run dev;
-
-ESTE PROJETO FOI REALIZADO POR:
-- [Henrik Santos](https://www.linkedin.com/in/henrik-santos-dev/)
+By [Henrik Santos](https://www.linkedin.com/in/henrik-santos-dev/).

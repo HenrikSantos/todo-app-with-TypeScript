@@ -10,7 +10,10 @@
     "test": "jest"
   },
   "jest": {
-    "testEnvironment": "jsdom"
+    "testEnvironment": "jsdom",
+    "moduleNameMapper": {
+      "\\.css$": "<rootDir>/src/tests/styleMock.cjs"
+    }
   },
   "dependencies": {
     "bootstrap": "^5.2.3",
