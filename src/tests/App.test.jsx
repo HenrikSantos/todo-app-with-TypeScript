@@ -87,3 +87,10 @@ test('examples are opt-in; dark theme persists', async () => {
   expect(document.documentElement).toHaveAttribute('data-theme','dark');
   expect(localStorage.getItem('daymark-theme')).toBe('dark');
 });
+
+test('footer has current copyright year and links to the author portfolio', () => {
+  render(<App />);
+  expect(screen.getByText('DAYMARK © ' + new Date().getFullYear())).toBeInTheDocument();
+  expect(screen.getByRole('link',{name:'Henrik Santos'})).toHaveAttribute('href','https://henriksantos.github.io/');
+  expect(screen.getByRole('link',{name:'Henrik Santos'})).toHaveAttribute('rel','noopener noreferrer');
+});
